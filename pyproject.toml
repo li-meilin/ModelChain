@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "modelchain"
+version = "0.0.1"
+description = "Tiny experimental library for chaining simple models."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "Mei Lin" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
