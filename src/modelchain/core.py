@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import Any, Callable, Dict, Iterable, List, Optional
+from typing import Any, Callable, Dict, Iterable, List, Optional, Tuple
 
 
 class Step:
@@ -34,4 +34,8 @@ class Pipeline:
             history.append(step.name)
 
         return PipelineResult(value=value, history=history)
+
+    def summary(self) -> Tuple[int, List[str]]:
+        names = [step.name for step in self._steps]
+        return len(names), names
 
