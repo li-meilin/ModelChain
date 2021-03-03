@@ -1,0 +1,15 @@
+{
+  "steps": [
+    {
+      "type": "multiply",
+      "name": "double",
+      "factor": 2
+    },
+    {
+      "type": "add",
+      "name": "shift",
+      "offset": 5
+    }
+  ]
+}
+
